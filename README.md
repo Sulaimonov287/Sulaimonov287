@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sulaimonov 👋</h1>
+<h1 align="center">Hi, I'm Sulaimonov </h1>
 <h3 align="center">Python Backend Developer · Django · DRF · FastAPI</h3>
 
 <p align="center">
